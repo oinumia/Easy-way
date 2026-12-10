@@ -36,19 +36,19 @@ export interface HeroSlideItem {
 export const HERO_SLIDES: HeroSlideItem[] = [
   {
     id: 'slide-ebay',
-    image: '/src/assets/images/hero_ebay_campus_1796921098671.jpg',
+    image: './src/assets/images/hero_ebay_campus_1796921098671.jpg',
     alt: 'eBay Global Marketplace Campus',
     showEbaySign: true,
   },
   {
     id: 'slide-hub',
-    image: '/src/assets/images/hero_commerce_hub_1796921097514.jpg',
+    image: './src/assets/images/hero_commerce_hub_1796921097514.jpg',
     alt: 'Smart E-Commerce Fulfillment Hub',
     caption: 'Smart Global Fulfillment',
   },
   {
     id: 'slide-mall',
-    image: '/src/assets/images/hero_global_marketplace_1796921096945.jpg',
+    image: './src/assets/images/hero_global_marketplace_1796921096945.jpg',
     alt: 'Partner Luxury Retail Showcase',
     caption: 'Verified Brand Partners',
   },
@@ -61,7 +61,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 230.49,
     dailySales: 8,
     growthRate: 19,
-    image: '/src/assets/images/product_snitch_jewelry_1796921097429.jpg',
+    image: './src/assets/images/product_snitch_jewelry_1796921097429.jpg',
     partner: 'PriyoShop',
   },
   {
@@ -70,7 +70,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 228.04,
     dailySales: 8,
     growthRate: 47,
-    image: '/src/assets/images/product_friends_wallet_two_1796921096766.jpg',
+    image: './src/assets/images/product_friends_wallet_two_1796921096766.jpg',
     partner: 'Daraz',
   },
   {
@@ -79,7 +79,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 228.04,
     dailySales: 6,
     growthRate: 55,
-    image: '/src/assets/images/product_friends_wallet_1796920723677.jpg',
+    image: './src/assets/images/product_friends_wallet_1796920723677.jpg',
     partner: 'PriyoShop',
   },
   {
@@ -88,7 +88,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 228.04,
     dailySales: 6,
     growthRate: 89,
-    image: '/src/assets/images/product_womens_wallet_1796920720865.jpg',
+    image: './src/assets/images/product_womens_wallet_1796920720865.jpg',
     partner: 'Daraz',
   },
   {
@@ -97,7 +97,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 229.26,
     dailySales: 5,
     growthRate: 72,
-    image: '/src/assets/images/product_braided_usbc_cable_1796920722531.jpg',
+    image: './src/assets/images/product_braided_usbc_cable_1796920722531.jpg',
     partner: 'Pickaboo',
   },
   {
@@ -106,7 +106,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 224.35,
     dailySales: 5,
     growthRate: 62,
-    image: '/src/assets/images/product_fast_usb_cable_1796920721438.jpg',
+    image: './src/assets/images/product_fast_usb_cable_1796920721438.jpg',
     partner: 'ajkerdeal.com',
   },
   {
@@ -115,7 +115,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 80.12,
     dailySales: 5,
     growthRate: 41,
-    image: '/src/assets/images/product_cat_ring_1796920724063.jpg',
+    image: './src/assets/images/product_cat_ring_1796920724063.jpg',
     partner: 'PriyoShop',
   },
   {
@@ -133,7 +133,7 @@ export const PRODUCTS: ProductItem[] = [
     priceBdt: 90.92,
     dailySales: 4,
     growthRate: 35,
-    image: '/src/assets/images/product_phone_holder_1796920723570.jpg',
+    image: './src/assets/images/product_phone_holder_1796920723570.jpg',
     partner: 'Daraz',
   },
 ];

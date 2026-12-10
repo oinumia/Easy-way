@@ -59,7 +59,7 @@ export const PortalShell: React.FC<PortalShellProps> = ({ user, onLogout }) => {
       priceDifference: 0,
       status: 'সম্পন্ন',
       createdAt: '2026-12-10 18:06:01',
-      image: '/src/assets/images/product_uv_curved_glass_1796921662977.jpg',
+      image: './src/assets/images/product_uv_curved_glass_1796921662977.jpg',
     },
     {
       id: 'ord-2',
@@ -72,7 +72,7 @@ export const PortalShell: React.FC<PortalShellProps> = ({ user, onLogout }) => {
       priceDifference: 0,
       status: 'সম্পন্ন',
       createdAt: '2026-12-10 18:05:23',
-      image: '/src/assets/images/product_coffee_metal_sticker_1796921662927.jpg',
+      image: './src/assets/images/product_coffee_metal_sticker_1796921662927.jpg',
     },
     {
       id: 'ord-3',
@@ -98,7 +98,7 @@ export const PortalShell: React.FC<PortalShellProps> = ({ user, onLogout }) => {
       priceDifference: 0,
       status: 'সম্পন্ন',
       createdAt: '2026-12-10 18:05:09',
-      image: '/src/assets/images/product_cow_ring_1796921664511.jpg',
+      image: './src/assets/images/product_cow_ring_1796921664511.jpg',
     },
     {
       id: 'ord-5',
@@ -111,7 +111,7 @@ export const PortalShell: React.FC<PortalShellProps> = ({ user, onLogout }) => {
       priceDifference: 0,
       status: 'সম্পন্ন',
       createdAt: '2026-12-10 18:05:02',
-      image: '/src/assets/images/product_womens_earrings_1796921419729.jpg',
+      image: './src/assets/images/product_womens_earrings_1796921419729.jpg',
     },
   ]);
 

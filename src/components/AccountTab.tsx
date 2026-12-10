@@ -281,7 +281,7 @@ export const AccountTab: React.FC<AccountTabProps> = ({
         className="w-full h-[118px] sm:h-[136px] rounded-[14px] overflow-hidden relative shadow-sm cursor-pointer text-left group"
       >
         <img
-          src="/src/assets/images/lottery_promo_banner_1796921419602.jpg"
+          src="./src/assets/images/lottery_promo_banner_1796921419602.jpg"
           alt="Lucky Prize Wheel Promotion"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover"
