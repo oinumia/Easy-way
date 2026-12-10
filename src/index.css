@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  .portal-system-font {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+  }
+
+  html,
+  body {
+    min-height: 100%;
+    background-color: #fcf5d4;
+  }
+
+  /* Keep browser autofill backgrounds clean white on light inputs */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+    -webkit-text-fill-color: #111827 !important;
+    caret-color: #111827;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+}
+
+.cn6-backdrop {
+  background-color: #060c17;
+  background-image:
+    radial-gradient(115% 65% at 18% 92%, rgba(21, 96, 26, 0.72) 0%, rgba(13, 59, 20, 0.42) 38%, rgba(6, 12, 23, 0) 74%),
+    radial-gradient(90% 55% at 88% 85%, rgba(12, 54, 24, 0.38) 0%, rgba(6, 12, 23, 0) 70%),
+    radial-gradient(85% 50% at 50% 0%, rgba(15, 29, 54, 0.65) 0%, rgba(6, 12, 23, 0) 72%);
+}
+
+.easyway-auth-backdrop {
+  background-color: #fcf5d4;
+  background-image:
+    radial-gradient(85% 60% at 15% 12%, rgba(255, 253, 242, 0.92) 0%, rgba(255, 253, 242, 0) 70%),
+    radial-gradient(75% 70% at 100% 35%, rgba(242, 211, 98, 0.78) 0%, rgba(242, 211, 98, 0) 72%),
+    radial-gradient(80% 65% at 55% 96%, rgba(241, 205, 86, 0.85) 0%, rgba(241, 205, 86, 0) 75%);
+}
+
+.cn6-glass-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.085) 0%,
+    rgba(255, 255, 255, 0.055) 45%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow:
+    0 24px 60px -16px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.cn6-pill-control {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow:
+    0 6px 20px -6px rgba(0, 0, 0, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.cn6-input-shell {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.18);
+  transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cn6-input-shell:hover {
+  border-color: rgba(255, 255, 255, 0.36);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.cn6-input-shell:focus-within {
+  border-color: rgba(34, 197, 94, 0.85);
+  background: rgba(255, 255, 255, 0.065);
+  box-shadow:
+    0 0 0 3px rgba(25, 190, 25, 0.18),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.cn6-input-shell[data-invalid="true"] {
+  border-color: rgba(248, 113, 113, 0.82);
+  box-shadow:
+    0 0 0 3px rgba(248, 113, 113, 0.16),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.cn6-primary-btn {
+  background: linear-gradient(180deg, #1cc71c 0%, #16b216 100%);
+  color: #071407;
+  box-shadow:
+    0 10px 24px -8px rgba(24, 186, 24, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cn6-primary-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow:
+    0 12px 28px -8px rgba(28, 199, 28, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.cn6-primary-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.cn6-primary-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@keyframes portal-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.portal-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: portal-marquee 18s linear infinite;
+}
+
+.portal-marquee-track:hover,
+.portal-marquee-track:active {
+  animation-play-state: paused;
+}
+
